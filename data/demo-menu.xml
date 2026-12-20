@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SYNTETICKÝ ukázkový jídelníček pro demo režim a testy – není to výstup strava.cz.
+  Schéma je odhad (viz src/parsers/stravaXml.js); jídla jsou vymyšlená a záměrně
+  obsahují značky [V] / [P], aby šlo vyzkoušet vyhodnocení.
+-->
+<jidelnicek zarizeni="0" nazev="Demo jídelna">
+  <den datum="2026-12-07">
+    <jidlo druh="Polévka" nazev="Polévka zeleninová s vejcem (1a,3,9)" alergeny="1,3,9"/>
+    <jidlo druh="Oběd 1" nazev="Kuřecí řízek, bramborová kaše, okurkový salát (1a,3,7) [P]" alergeny="1,3,7"/>
+    <jidlo druh="Oběd 2" nazev="Čočka na kyselo, vejce, chléb, okurka (1a,3,7) [V]" alergeny="1,3,7"/>
+  </den>
+  <den datum="2026-12-08">
+    <jidlo druh="Polévka" nazev="Polévka hovězí s nudlemi (1a,3,9)" alergeny="1,3,9"/>
+    <jidlo druh="Oběd 1" nazev="Smažený sýr, hranolky, tatarská omáčka (1a,3,7)" alergeny="1,3,7"/>
+    <jidlo druh="Oběd 2" nazev="Hovězí guláš, houskový knedlík (1a,3,7)" alergeny="1,3,7"/>
+  </den>
+  <den datum="2026-12-09">
+    <jidlo druh="Polévka" nazev="Polévka bramborová (1a,9)" alergeny="1,9"/>
+    <jidlo druh="Oběd 1" nazev="Rybí prsty, vařené brambory, tatarská omáčka (1a,3,4)" alergeny="1,3,4"/>
+    <jidlo druh="Oběd 2" nazev="Domácí palačinky s tvarohem a ovocem (1a,3,7)" alergeny="1,3,7"/>
+  </den>
+  <den datum="2026-12-10">
+    <jidlo druh="Polévka" nazev="Polévka čočková (1a,9)" alergeny="1,9"/>
+    <jidlo druh="Oběd 1" nazev="Vepřová svíčková na smetaně, houskový knedlík (1a,3,7)" alergeny="1,3,7"/>
+    <jidlo druh="Oběd 2" nazev="Zeleninové rizoto se sýrem, mrkvový salát (7,9)" alergeny="7,9"/>
+  </den>
+  <den datum="2026-12-11">
+    <jidlo druh="Polévka" nazev="Polévka kuřecí vývar s těstovinou (1a,3,9)" alergeny="1,3,9"/>
+    <jidlo druh="Oběd 1" nazev="Těstoviny s boloňskou omáčkou, sýr (1a,3,7) [P]" alergeny="1,3,7"/>
+    <jidlo druh="Oběd 2" nazev="Pečený losos, bramborová kaše, dušená mrkev (4,7)" alergeny="4,7"/>
+  </den>
+
+  <den datum="2026-12-14">
+    <jidlo druh="Polévka" nazev="Polévka kulajda (1a,3,7,9)" alergeny="1,3,7,9"/>
+    <jidlo druh="Oběd 1" nazev="Vepřové na paprice, těstoviny (1a,3,7) [V]" alergeny="1,3,7"/>
+    <jidlo druh="Oběd 2" nazev="Zapečené těstoviny se zeleninou a sýrem (1a,3,7)" alergeny="1,3,7"/>
+  </den>
+  <den datum="2026-12-15">
+    <jidlo druh="Polévka" nazev="Polévka zeleninová (1a,9)" alergeny="1,9"/>
+    <jidlo druh="Oběd 1" nazev="Kuřecí nugetky, bramborová kaše, kečup (1a,3,7)" alergeny="1,3,7"/>
+    <jidlo druh="Oběd 2" nazev="Fazolové lusky na smetaně, vařené brambory (7)" alergeny="7"/>
+  </den>
+  <den datum="2026-12-16">
+    <jidlo druh="Polévka" nazev="Polévka hrachová s krutony (1a,9)" alergeny="1,9"/>
+    <jidlo druh="Oběd 1" nazev="Bramborové knedlíky plněné uzeným masem, zelí (1a,3,7)" alergeny="1,3,7"/>
+    <jidlo druh="Oběd 2" nazev="Ovocné knedlíky s tvarohem a máslem (1a,3,7)" alergeny="1,3,7"/>
+  </den>
+  <den datum="2026-12-17">
+    <jidlo druh="Polévka" nazev="Polévka rajská s rýží (1a,9)" alergeny="1,9"/>
+    <jidlo druh="Oběd 1" nazev="Treska zapečená se sýrem, brambory, salát (4,7)" alergeny="4,7"/>
+    <jidlo druh="Oběd 2" nazev="Sekaná pečeně, bramborová kaše, kysané zelí (1a,3,7)" alergeny="1,3,7"/>
+  </den>
+  <den datum="2026-12-18">
+    <jidlo druh="Polévka" nazev="Polévka česnečka s vejcem (1a,3,9)" alergeny="1,3,9"/>
+    <jidlo druh="Oběd 1" nazev="Pizza šunková (1a,7)" alergeny="1,7"/>
+    <jidlo druh="Oběd 2" nazev="Cizrnové kari s rýží (9) [V]" alergeny="9"/>
+  </den>
+</jidelnicek>

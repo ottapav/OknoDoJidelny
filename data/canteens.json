@@ -1,0 +1,12 @@
+{
+  "_comment": "Ruční seznam jídelen pro výběr v UI. Čísla pocházejí z veřejných webů škol, které je uvádějí v návodu k přihlášení na strava.cz. Chybí-li tvoje jídelna, zadej její číslo přímo do vyhledávání, nebo ji sem doplň.",
+  "canteens": [
+    { "id": "3219", "name": "Jídelna č. 3219", "note": "ukázka z vyhledávání, název nezjištěn" },
+    { "id": "4916", "name": "ZŠ Na Výběžku", "note": "číslo z webu školy" },
+    { "id": "872", "name": "ZŠ Dobré", "city": "Dobré", "note": "číslo z webu školy" },
+    { "id": "893", "name": "ZŠ Těšínská, Šenov", "city": "Šenov", "note": "číslo z webu školy (zapisováno 0893)" },
+    { "id": "6585", "name": "Jídelna web.cvvoda.cz", "note": "číslo z webu školy" },
+    { "id": "10161", "name": "Školní jídelna Česká Skalice", "city": "Česká Skalice", "note": "číslo z webu města" },
+    { "id": "11592", "name": "Jídelna č. 11592", "note": "číslo použité v projektu eduvize, název nezjištěn" }
+  ]
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Okno do jídelny</title>
+    <meta name="description" content="Jídelníček školní jídelny s odhadem, co se vaří a co je z polotovaru." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect x=%2712%27 y=%2712%27 width=%2776%27 height=%2776%27 rx=%2714%27 fill=%27%232f6f4e%27/%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2720%27 fill=%27none%27 stroke=%27white%27 stroke-width=%278%27/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <h1>Okno do jídelny</h1>
+        <p class="tagline">Co se opravdu vaří a co je z polotovaru? Podívej se do jídelníčku z&nbsp;strava.cz.</p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section id="step-pick" aria-labelledby="h-pick">
+        <h2 id="h-pick"><span class="step-no">1</span> Vyber jídelnu</h2>
+        <div id="picker"></div>
+      </section>
+
+      <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+
+      <section id="step-menu" aria-labelledby="h-menu" hidden>
+        <h2 id="h-menu"><span class="step-no">2</span> Jídelníček s hodnocením</h2>
+        <div id="legend"></div>
+        <div id="menu"></div>
+      </section>
+
+      <section id="step-stats" aria-labelledby="h-stats" hidden>
+        <h2 id="h-stats"><span class="step-no">3</span> Statistiky týdne</h2>
+        <div id="stats"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          Hodnocení je <strong>odhad podle názvu jídla</strong>, ne informace od jídelny. Jistotu dává jen značka
+          <span class="marker">[V]</span> (vlastní výroba) nebo <span class="marker">[P]</span> (polotovar) připsaná u jídla.
+          Nejde o oficiální službu strava.cz.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

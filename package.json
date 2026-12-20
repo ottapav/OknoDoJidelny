@@ -1,0 +1,19 @@
+{
+  "name": "okno-do-jidelny",
+  "version": "0.1.0",
+  "description": "Okno do jídelny – načte jídelníček ze strava.cz, odhadne co je vařené a co z polotovaru, otaguje jídla a ukáže týdenní statistiky.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0"
+  }
+}
