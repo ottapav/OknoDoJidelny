@@ -1,0 +1,13 @@
+# Render Blueprint – https://render.com/docs/blueprint-spec
+# Nasazení: Render dashboard → New → Blueprint → vyber tohle repo.
+# Verze Pythonu se bere ze souboru .python-version (Render ho čte z kořene repa).
+services:
+  - type: web
+    name: okno-do-jidelny
+    runtime: python
+    plan: free # Free služba po čase nečinnosti usíná, první požadavek pak trvá déle.
+    region: frankfurt # nejblíž ČR; po vytvoření služby už nejde změnit
+    buildCommand: pip install .
+    startCommand: uvicorn --factory oknodojidelny.app:create_app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
