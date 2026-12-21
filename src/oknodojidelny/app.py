@@ -116,6 +116,11 @@ def create_app(
 
     # --- API ---
 
+    # Health check: konvenční /health i /api/health, GET i HEAD (HEAD používají monitorovací služby).
+    # V dokumentaci (OpenAPI) je jen GET /api/health; HEAD a alias /health jsou skryté,
+    # protože route s více metodami by dostala duplicitní operation ID.
+    @app.api_route("/health", methods=["GET", "HEAD"], include_in_schema=False)
+    @app.head("/api/health", include_in_schema=False)
     @app.get("/api/health", tags=["system"])
     async def health() -> dict[str, bool]:
         return {"ok": True}

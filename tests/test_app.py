@@ -111,8 +111,19 @@ def test_neznamy_api_endpoint_je_404_json(client):
     assert response.json()["error"] == "Neznámý endpoint"
 
 
-def test_health(client):
-    assert client.get("/api/health").json() == {"ok": True}
+@pytest.mark.parametrize("path", ["/health", "/api/health"])
+def test_health_get(client, path):
+    response = client.get(path)
+    assert response.status_code == 200
+    assert response.json() == {"ok": True}
+
+
+@pytest.mark.parametrize("path", ["/health", "/api/health"])
+def test_health_head(client, path):
+    # HEAD používají monitorovací služby (např. UptimeRobot)
+    response = client.head(path)
+    assert response.status_code == 200
+    assert response.content == b""
 
 
 def test_openapi_dokumentace_existuje(client):

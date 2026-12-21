@@ -35,6 +35,16 @@ Služba se sestaví příkazem `pip install .`, spustí se `uvicorn --factory ok
 a Render kontroluje `/api/health`. Verze Pythonu je v [`.python-version`](.python-version).
 Blueprint počítá s plánem `free` (po čase nečinnosti usíná, první požadavek je pak pomalejší) a regionem `frankfurt`.
 
+Službu jde vytvořit i ručně (New → Web Service) s těmito hodnotami:
+
+| Pole | Hodnota |
+|---|---|
+| Build Command | `pip install -r requirements.txt` (výchozí; soubor v repu nainstaluje aplikaci z `pyproject.toml`) |
+| Start Command | `uvicorn --factory oknodojidelny.app:create_app --host 0.0.0.0 --port $PORT` |
+| Health Check Path | `/health` (nebo `/api/health`) |
+
+Health endpoint odpovídá `{"ok": true}` na `GET` i `HEAD`, takže ho lze použít i pro externí monitoring.
+
 ## Architektura
 
 Všechno mezi moduly se předává ve stejném tvaru (`model.py`, pydantic), takže jde kterýkoli díl vyměnit.

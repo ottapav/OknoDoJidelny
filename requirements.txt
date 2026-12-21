@@ -1,0 +1,3 @@
+# Nainstaluje aplikaci i se závislostmi z pyproject.toml.
+# Pro hostingy, které standardně spouští `pip install -r requirements.txt` (např. ručně vytvořená služba na Renderu).
+.
